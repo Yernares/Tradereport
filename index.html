@@ -1,0 +1,754 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title data-i18n="page_title">Ернар Серік — Economist | Trade &amp; Investment Analytics</title>
+<meta name="description" content="Экономист-аналитик с 14-летним опытом в инвестиционной, торговой и промышленной политике Казахстана. Руководитель проекта «Мониторинг взаимных инвестиций» с ЕАБР, автор TradeReport.">
+<meta property="og:title" content="Ернар Серік — Economist | Trade &amp; Investment Analytics">
+<meta property="og:description" content="Экономист-аналитик: инвестиции, торговля, промышленная политика Казахстана и Центральной Азии. Проект с ЕАБР, платформа TradeReport.">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Ернар Серік — Economist | Trade &amp; Investment Analytics">
+<meta name="twitter:description" content="Экономист-аналитик: инвестиции, торговля, промышленная политика Казахстана и Центральной Азии.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230b2b4a%22/><rect x=%2210%22 y=%2210%22 width=%2212%22 height=%2212%22 rx=%222%22 fill=%22%231160c4%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#ffffff;
+    --bg-soft:#f4f7fb;
+    --bg-card:#ffffff;
+    --navy:#0b2b4a;
+    --blue:#1160c4;
+    --blue-dark:#0c478f;
+    --blue-light:#e9f1fb;
+    --text:#1c2430;
+    --muted:#5b6472;
+    --line:#dde3ea;
+    --radius:10px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:'Inter', sans-serif;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3, .display{
+    font-family:'Inter', sans-serif;
+    font-weight:700;
+    color:var(--navy);
+    letter-spacing:-0.01em;
+  }
+  a{color:inherit; text-decoration:none;}
+  .wrap{max-width:1080px; margin:0 auto; padding:0 32px;}
+  @media(max-width:640px){.wrap{padding:0 20px;}}
+
+  /* small square accent mark, institutional rather than decorative */
+  .tri{
+    display:inline-block;
+    width:9px; height:9px;
+    border-radius:2px;
+    background:var(--blue);
+  }
+  .tri.small{width:7px; height:7px;}
+  .tri.gold{background:var(--blue-dark);}
+
+  /* thin flat rule between sections */
+  .divider{height:1px; background:var(--line);}
+  .divider.flip{height:1px; background:var(--line);}
+
+  /* NAV */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:rgba(255,255,255,0.94);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav{display:flex; align-items:center; justify-content:space-between; padding:18px 0; gap:16px;}
+  .brand{display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; color:var(--navy); white-space:nowrap;}
+  .navlinks{display:flex; align-items:center; gap:28px; font-size:14px; color:var(--muted);}
+  .navlinks a:hover{color:var(--blue);}
+  @media(max-width:850px){.navlinks a:not(.lang-switch){display:none;}}
+
+  /* LANGUAGE SWITCH */
+  .lang-switch{
+    display:flex; align-items:center; gap:2px;
+    border:1px solid var(--line); border-radius:6px; padding:2px;
+    font-size:12px; font-weight:700;
+  }
+  .lang-switch button{
+    border:none; background:none; cursor:pointer;
+    padding:5px 10px; border-radius:4px;
+    font-family:'Inter', sans-serif; font-size:12px; font-weight:700;
+    color:var(--muted); letter-spacing:0.02em;
+  }
+  .lang-switch button.active{background:var(--blue); color:#fff;}
+  .lang-switch button:not(.active):hover{color:var(--blue);}
+
+  /* HERO */
+  .hero{
+    padding:88px 0 64px;
+    background:
+      linear-gradient(180deg, var(--blue-light) 0%, var(--bg) 60%);
+  }
+  .eyebrow{
+    display:flex; align-items:center; gap:8px;
+    font-size:13px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase;
+    color:var(--blue); margin-bottom:20px;
+  }
+  .hero h1{
+    font-size:clamp(36px, 5.6vw, 58px);
+    line-height:1.08;
+    max-width:820px;
+  }
+  .hero .role{
+    margin-top:16px;
+    font-size:18px;
+    color:var(--navy);
+    font-weight:500;
+    max-width:640px;
+  }
+  .hero .bio{
+    margin-top:18px;
+    font-size:15.5px;
+    color:var(--muted);
+    max-width:660px;
+  }
+  .cta-row{display:flex; gap:12px; margin-top:32px; flex-wrap:wrap;}
+  .btn{
+    padding:12px 22px;
+    border-radius:6px;
+    font-size:14px; font-weight:600;
+    border:1px solid var(--line);
+    display:inline-flex; align-items:center; gap:8px;
+  }
+  .btn.primary{background:var(--blue); color:#fff; border-color:var(--blue);}
+  .btn.primary:hover{background:var(--blue-dark); border-color:var(--blue-dark);}
+  .btn.ghost{background:#fff; color:var(--navy);}
+  .btn.ghost:hover{border-color:var(--blue); color:var(--blue);}
+
+  /* STATS */
+  .stats{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--line); border:1px solid var(--line); margin-top:56px;
+    border-radius:var(--radius); overflow:hidden;
+  }
+  .stat{background:#fff; padding:22px 20px;}
+  .stat .num{font-size:clamp(20px, 2.4vw, 28px); font-weight:800; color:var(--blue); white-space:nowrap;}
+  .stat .label{font-size:12.5px; color:var(--muted); margin-top:4px;}
+  @media(max-width:640px){.stats{grid-template-columns:1fr 1fr;}}
+
+  /* SECTION generic */
+  section{padding:76px 0;}
+  .section-head{display:flex; align-items:center; gap:10px; margin-bottom:34px;}
+  .section-head h2{font-size:25px;}
+  .section-head .tri{margin-top:2px;}
+  #about, #work{background:var(--bg-soft);}
+
+  /* ABOUT / FOCUS TAGS */
+  .about-grid{display:grid; grid-template-columns:1.1fr 0.9fr; gap:56px;}
+  @media(max-width:800px){.about-grid{grid-template-columns:1fr;}}
+  .about-grid p{color:var(--muted); font-size:15.5px; margin-bottom:14px;}
+  .tag-cloud{display:flex; flex-wrap:wrap; gap:8px; align-content:flex-start;}
+  .tag{
+    font-size:12.5px; font-weight:600;
+    padding:7px 13px; background:var(--blue-light); color:var(--blue-dark);
+    border-radius:999px;
+  }
+
+  /* TIMELINE */
+  .timeline{border-left:2px solid var(--line); padding-left:32px; position:relative;}
+  .titem{position:relative; padding-bottom:38px;}
+  .titem:last-child{padding-bottom:0;}
+  .titem::before{
+    content:''; position:absolute; left:-38px; top:5px;
+    width:9px; height:9px; border-radius:2px;
+    background:var(--blue);
+  }
+  .titem .when{font-size:12px; font-weight:700; color:var(--blue); letter-spacing:0.03em; text-transform:uppercase;}
+  .titem h3{font-size:18px; margin-top:6px; color:var(--navy);}
+  .titem .org{color:var(--muted); font-size:14px; margin-top:2px;}
+  .titem .desc{color:var(--muted); font-size:14.5px; margin-top:10px; max-width:640px;}
+  #timeline-more{display:none;}
+  #timeline-toggle{
+    margin-top:8px; margin-left:32px;
+    background:none; border:none; cursor:pointer;
+    font-family:'Inter', sans-serif; font-size:14px; font-weight:600;
+    color:var(--blue); padding:0;
+  }
+  #timeline-toggle:hover{color:var(--blue-dark); text-decoration:underline;}
+
+  /* PUBLICATIONS / CHANNELS — pricing-card style */
+  .cards{display:grid; grid-template-columns:repeat(3,1fr); gap:20px;}
+  @media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:640px){.cards{grid-template-columns:1fr;}}
+  .card{
+    background:#fff; border:1px solid var(--line); padding:26px;
+    border-radius:var(--radius);
+    display:flex; flex-direction:column; gap:12px;
+    box-shadow:0 1px 2px rgba(16,24,40,0.04);
+    transition:box-shadow 0.15s ease, transform 0.15s ease;
+  }
+  .card:hover{box-shadow:0 8px 20px rgba(16,24,40,0.08); transform:translateY(-2px);}
+  .card .tri.small{align-self:flex-start;}
+  .card h3{font-size:17px; color:var(--navy);}
+  .card .meta{font-size:12.5px; font-weight:600; color:var(--blue);}
+  .card p{font-size:14px; color:var(--muted);}
+  .card .go{font-size:13px; font-weight:600; color:var(--blue); margin-top:auto;}
+  .card .go:hover{color:var(--blue-dark);}
+  .card .go.soon{color:var(--muted); cursor:default; font-weight:500;}
+
+  /* CONTACT — brand-color CTA band, like a pricing page footer */
+  .contact{
+    background:var(--navy);
+    padding:76px 0;
+    text-align:center;
+  }
+  .contact h2{color:#fff; font-size:29px; max-width:560px; margin:0 auto 14px;}
+  .contact p{color:#c3d2e3; max-width:480px; margin:0 auto 32px; font-size:15px;}
+  .contact .btn.ghost{background:transparent; border-color:rgba(255,255,255,0.35); color:#fff;}
+  .contact .btn.ghost:hover{border-color:#fff; color:#fff; background:rgba(255,255,255,0.08);}
+  .contact .btn.primary{background:#fff; color:var(--navy); border-color:#fff;}
+  .contact .btn.primary:hover{background:#e9f1fb;}
+
+  footer{
+    border-top:1px solid var(--line); padding:26px 0; text-align:center;
+    color:var(--muted); font-size:13px; background:#fff;
+  }
+
+  ::selection{background:var(--blue-light); color:var(--navy);}
+  a:focus-visible, button:focus-visible{outline:2px solid var(--blue); outline-offset:3px;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <nav>
+      <div class="brand"><span class="tri small"></span>&nbsp;<span data-i18n="nav_name">Ернар Серік</span>&nbsp;<span style="color:var(--muted); font-weight:400;">/ TradeReport</span></div>
+      <div class="navlinks">
+        <a href="#about" data-i18n="nav_about">Обо мне</a>
+        <a href="#experience" data-i18n="nav_experience">Опыт</a>
+        <a href="#analytics" data-i18n="nav_analytics">Аналитика</a>
+        <a href="#work" data-i18n="nav_work">Проекты</a>
+        <a href="#interviews" data-i18n="nav_interviews">Интервью</a>
+        <a href="#contact" data-i18n="nav_contact">Контакты</a>
+        <div class="lang-switch">
+          <button id="btn-qaz" onclick="setLang('qaz')">QAZ</button>
+          <button id="btn-ru" class="active" onclick="setLang('ru')">RU</button>
+          <button id="btn-en" onclick="setLang('en')">EN</button>
+        </div>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="eyebrow"><span class="tri small"></span> <span data-i18n="hero_location">Astana, Kazakhstan</span></div>
+    <h1 data-i18n="hero_name">Ернар Серік</h1>
+    <p class="role" data-i18n="hero_role">Экономист-аналитик и руководитель исследовательских проектов — инвестиционная, торговая и промышленная политика</p>
+    <p class="bio" data-i18n="hero_bio">14+ лет в экономической, торговой и инвестиционной аналитике: от переговоров по ВТО и тарифной политике до руководства с 2023 года проектом «Мониторинг взаимных инвестиций» совместно с Евразийским банком развития (ЕАБР) и аналитической платформой TradeReport. Директор по инвестициям в ТОО «Национальное бюро экономических исследований».</p>
+    <div class="cta-row">
+      <a class="btn primary" href="https://telegram.me/tradereportkz">Telegram · TradeReport</a>
+      <a class="btn ghost" href="https://www.threads.com/@tradereport.kz?hl=en">Threads</a>
+      <a class="btn ghost" href="mailto:serikets@gmail.com" data-i18n="hero_cta_contact">Написать</a>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><div class="num">14+</div><div class="label" data-i18n="stat_years">лет в аналитике</div></div>
+      <div class="stat"><div class="num">2 039</div><div class="label" data-i18n="stat_tg">подписчиков Telegram</div></div>
+      <div class="stat"><div class="num">1 582</div><div class="label" data-i18n="stat_th">подписчиков Threads</div></div>
+      <div class="stat"><div class="num">3</div><div class="label" data-i18n="stat_kids">отец троих детей</div></div>
+    </div>
+
+    <div style="margin-top:36px; display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
+      <span style="font-size:12px; font-weight:600; letter-spacing:0.05em; text-transform:uppercase; color:var(--muted);" data-i18n="media_label">Материалы перепечатывают</span>
+      <span style="color:var(--line);">·</span>
+      <span style="font-size:14px; font-weight:500; color:var(--navy);">Forbes Kazakhstan</span>
+      <span style="color:var(--line);">·</span>
+      <span style="font-size:14px; font-weight:500; color:var(--navy);">Kapital.kz</span>
+      <span style="color:var(--line);">·</span>
+      <span style="font-size:14px; font-weight:500; color:var(--navy);" data-i18n="media_vlast">Власть</span>
+      <span style="color:var(--line);">·</span>
+      <span style="font-size:14px; font-weight:500; color:var(--navy);">Kursiv</span>
+      <span style="color:var(--line);">·</span>
+      <span style="font-size:14px; font-weight:500; color:var(--navy);">EconomyKZ</span>
+      <span style="color:var(--line);">·</span>
+      <span style="font-size:14px; font-weight:500; color:var(--navy);">Tengenomika</span>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="section-head"><span class="tri small"></span><h2 data-i18n="about_title">Обо мне</h2></div>
+      <p data-i18n="about_p1">Экономист-аналитик с 14-летним опытом в инвестиционной, торговой и промышленной политике. Участвовал в тарифных переговорах в рамках вступления Казахстана в ВТО, а также в торгово-экономических переговорах Казахстана с Ираном, Израилем, Сингапуром, Россией и Кыргызстаном. Руководил разработкой Концепции инвестиционной политики РК, Рейтинга инвестиционной активности регионов Казахстана и проектом «Мониторинг взаимных инвестиций ЕАБР».</p>
+      <p data-i18n="about_p2">Образование — механико-математический факультет МГУ им. М.В. Ломоносова (2011), что определяет подход к данным: строгая методология и проверяемые модели, а не только нарратив. Дополнительно — программы IMF по макроэкономическому анализу, WTO Workshop on Trade Policy Modelling (Вена) и General Equilibrium Modelling using RunGTAP (Бангкок).</p>
+      <p data-i18n="about_p3">Веду аналитическую платформу TradeReport — о торговле, инвестициях и региональной экономике Казахстана и Центральной Азии. Член клуба экспертов при Сенате РК, зачислен в региональный кадровый резерв г. Астана, вошёл в Топ-100 Президентского молодёжного кадрового резерва.</p>
+      <p data-i18n="about_p4">Казахский — родной, русский — C2, английский — B2 (в процессе активного развития).</p>
+    </div>
+    <div>
+      <div class="section-head" style="margin-bottom:16px;"><h2 style="font-size:16px; color:var(--muted); font-weight:600;" data-i18n="skills_title">Компетенции</h2></div>
+      <div class="tag-cloud">
+        <span class="tag" data-i18n="tag_1">Внешняя торговля</span>
+        <span class="tag" data-i18n="tag_2">ПИИ / FDI</span>
+        <span class="tag" data-i18n="tag_3">Промышленная политика</span>
+        <span class="tag" data-i18n="tag_4">Региональное развитие</span>
+        <span class="tag" data-i18n="tag_5">СЭЗ / индустриальные зоны</span>
+        <span class="tag" data-i18n="tag_6">ИОК</span>
+        <span class="tag" data-i18n="tag_7">Макроанализ</span>
+        <span class="tag" data-i18n="tag_8">Инвестпредложения для инвесторов</span>
+        <span class="tag" data-i18n="tag_9">Переговоры</span>
+        <span class="tag">Excel / VBA / Power Query</span>
+        <span class="tag">Power BI</span>
+        <span class="tag">Python / Pandas</span>
+        <span class="tag">SQL</span>
+        <span class="tag" data-i18n="tag_10">Регрессионный анализ</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider flip"></div>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head"><span class="tri small"></span><h2 data-i18n="exp_title">Опыт</h2></div>
+    <div class="timeline">
+      <div class="titem">
+        <div class="when" data-i18n="exp_0_when">Апрель 2026 — н.в.</div>
+        <h3 data-i18n="exp_0_role">Директор по инвестициям</h3>
+        <div class="org" data-i18n="exp_0_org">ТОО «Национальное бюро экономических исследований»</div>
+        <div class="desc" data-i18n="exp_0_desc">Руководство аналитическими проектами по инвестиционной, промышленной и торговой политике. С 2023 года — руководитель проекта «Мониторинг взаимных инвестиций», реализуемого совместно с Евразийским банком развития (ЕАБР). Развитие платформы TradeReport.</div>
+      </div>
+      <div id="timeline-more">
+      <div class="titem">
+        <div class="when" data-i18n="exp_1_when">Дек 2024 — апр 2025</div>
+        <h3 data-i18n="exp_1_role">Зам. директора департамента стратегических проектов</h3>
+        <div class="org" data-i18n="exp_1_org">Allur Auto, группа автомобильных компаний</div>
+        <div class="desc" data-i18n="exp_1_desc">Мониторинг проектов локализации, производственной кооперации и промышленной инфраструктуры. Переговоры с соинвесторами.</div>
+      </div>
+      <div class="titem">
+        <div class="when" data-i18n="exp_2_when">Сен 2024 — ноя 2024</div>
+        <h3 data-i18n="exp_2_role">Директор</h3>
+        <div class="org">Aqtobe Investment Center</div>
+        <div class="desc" data-i18n="exp_2_desc">Взаимодействие с инвесторами, формирование ценностных предложений для повышения инвестиционной привлекательности Актюбинской области.</div>
+      </div>
+      <div class="titem">
+        <div class="when" data-i18n="exp_3_when">Ноя 2019 — авг 2024</div>
+        <h3 data-i18n="exp_3_role">Директор Центра развития инвестиционной и торговой политики</h3>
+        <div class="org" data-i18n="exp_3_org">АО «Институт экономических исследований»</div>
+        <div class="desc" data-i18n="exp_3_desc">Разработка Концепции инвестиционной политики и Рейтинга инвестиционной активности регионов Казахстана. Руководство проектом «Мониторинг взаимных инвестиций ЕАБР — 2023».</div>
+      </div>
+      <div class="titem">
+        <div class="when" data-i18n="exp_4_when">Июль — окт 2019</div>
+        <h3 data-i18n="exp_4_role">Консультант</h3>
+        <div class="org">Dasco Consulting Group</div>
+        <div class="desc" data-i18n="exp_4_desc">Разработка Стратегии развития города Павлодар до 2050 года и рейтинга экспортоориентированности регионов Казахстана.</div>
+      </div>
+      <div class="titem">
+        <div class="when" data-i18n="exp_5_when">Окт 2011 — май 2019</div>
+        <h3 data-i18n="exp_5_role">От эксперта до руководителя департамента анализа доступа на рынок товаров</h3>
+        <div class="org" data-i18n="exp_5_org">АО «Центр развития торговой политики» при МНЭ РК</div>
+        <div class="desc" data-i18n="exp_5_desc">Тарифные переговоры в рамках вступления Казахстана в ВТО; торгово-экономические переговоры с Ираном, Израилем, Сингапуром, Россией и Кыргызстаном.</div>
+      </div>
+      <div class="titem">
+        <div class="when">2011</div>
+        <h3 data-i18n="exp_6_role">Механико-математический факультет, математика</h3>
+        <div class="org" data-i18n="exp_6_org">МГУ им. М.В. Ломоносова</div>
+        <div class="desc" data-i18n="exp_6_desc">Базовое математическое образование, определяющее методологический подход к экономическому анализу.</div>
+      </div>
+      </div>
+    </div>
+    <button id="timeline-toggle" data-i18n="timeline_toggle_show" onclick="toggleTimeline()">Показать весь опыт →</button>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<section id="analytics">
+  <div class="wrap">
+    <div class="section-head"><span class="tri small"></span><h2 data-i18n="analytics_title">Аналитика</h2></div>
+    <div class="cards">
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="an_1_title">Рейтинг инвестиционной активности регионов РК</h3>
+        <div class="meta" data-i18n="an_1_meta">Методология и расчёты</div>
+        <p data-i18n="an_1_p">Оценка регионов Казахстана по объёму и качеству привлекаемых инвестиций.</p>
+        <span class="go soon" data-i18n="link_read">Скоро</span>
+      </div>
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="an_2_title">Рейтинг СЭЗ Казахстана</h3>
+        <div class="meta" data-i18n="an_2_meta">Собственная методология</div>
+        <p data-i18n="an_2_p">Оценка вклада каждой из 18 СЭЗ в региональную экономику — не по абсолютным, а по относительным показателям.</p>
+        <span class="go soon" data-i18n="link_read2">Скоро</span>
+      </div>
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="an_3_title">Мониторинг взаимных инвестиций ЕАБР</h3>
+        <div class="meta" data-i18n="an_3_meta">EABR · с 2023 г.</div>
+        <p data-i18n="an_3_p">Флагманский проект: взаимные ПИИ в Евразийском регионе достигли рекордных $48,4 млрд.</p>
+        <a class="go" href="https://eabr.org/press/releases/vzaimnye-investitsii-v-evraziyskom-regione-dostigli-rekordnykh-48-4-mlrd-novyy-doklad-eabr/" data-i18n="link_report">Читать доклад →</a>
+      </div>
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="an_4_title">Аналитика на EconomyKZ.org</h3>
+        <div class="meta" data-i18n="an_4_meta">Регулярные материалы</div>
+        <p data-i18n="an_4_p">Статьи по инвестициям, промышленной политике и региональной экономике Казахстана.</p>
+        <a class="go" href="https://economykz.org/" data-i18n="link_site">Открыть сайт →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider flip"></div>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head"><span class="tri small"></span><h2 data-i18n="projects_title">Проекты</h2></div>
+    <div class="cards" style="grid-template-columns:repeat(2,1fr); max-width:700px;">
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3>TradeReport</h3>
+        <div class="meta" data-i18n="proj_1_meta">Telegram · 2 039 подписчиков</div>
+        <p data-i18n="proj_1_p">Аналитический канал о торговле, инвестициях и промышленной политике Казахстана и Центральной Азии.</p>
+        <a class="go" href="https://telegram.me/tradereportkz" data-i18n="link_channel">Открыть канал →</a>
+      </div>
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="proj_2_title">TradeReport на Threads</h3>
+        <div class="meta" data-i18n="proj_2_meta">Threads · 1 582 подписчика</div>
+        <p data-i18n="proj_2_p">Короткие данные-визуализации, карты и сравнения по экономике региона.</p>
+        <a class="go" href="https://www.threads.com/@tradereport.kz?hl=en" data-i18n="link_profile">Открыть профиль →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider flip"></div>
+
+<section id="interviews">
+  <div class="wrap">
+    <div class="section-head"><span class="tri small"></span><h2 data-i18n="interviews_title">Интервью</h2></div>
+    <div class="cards" style="grid-template-columns:repeat(3,1fr);">
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="int_1_title">Интервью 1</h3>
+        <div class="meta">YouTube</div>
+        <a class="go" href="https://www.youtube.com/watch?v=xXTkTG3iQPI&list=PL4BPbwu5XneAxP8GlU8Wl9FlbZo-xc4qJ" data-i18n="link_watch1">Смотреть →</a>
+      </div>
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="int_2_title">Интервью 2</h3>
+        <div class="meta">YouTube</div>
+        <a class="go" href="https://www.youtube.com/watch?v=uhwjaR8Iuo0&list=PL4BPbwu5XneAxP8GlU8Wl9FlbZo-xc4qJ&index=5" data-i18n="link_watch2">Смотреть →</a>
+      </div>
+      <div class="card">
+        <span class="tri small gold"></span>
+        <h3 data-i18n="int_3_title">Интервью 3</h3>
+        <div class="meta">YouTube</div>
+        <a class="go" href="https://www.youtube.com/watch?v=Y0Z2pxjWdB0&list=PL4BPbwu5XneAxP8GlU8Wl9FlbZo-xc4qJ&index=10" data-i18n="link_watch3">Смотреть →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="contact" id="contact">
+  <div class="wrap">
+    <h2 data-i18n="contact_title">Открыт к сотрудничеству и новым проектам</h2>
+    <p data-i18n="contact_p">Аналитика по торговле и инвестициям, региональные рейтинги, консультации по промышленной политике.</p>
+    <div class="cta-row" style="justify-content:center;">
+      <a class="btn primary" href="https://telegram.me/tradereportkz" data-i18n="contact_tg">Написать в Telegram</a>
+      <a class="btn ghost" href="mailto:serikets@gmail.com">Email</a>
+      <a class="btn ghost" href="https://www.facebook.com/yernares/">Facebook</a>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap" data-i18n="footer_text">© 2026 Ернар Серік · TradeReport — Trade &amp; Investment Analytics · Astana, Kazakhstan</div>
+</footer>
+
+<script>
+const T = {
+  ru: {
+    page_title: "Ернар Серік — Economist | Trade & Investment Analytics",
+    hero_location: "Астана, Казахстан",
+    nav_name: "Ернар Серік",
+    nav_about: "Обо мне",
+    nav_experience: "Опыт",
+    nav_analytics: "Аналитика",
+    nav_work: "Проекты",
+    nav_interviews: "Интервью",
+    nav_contact: "Контакты",
+    hero_name: "Ернар Серік",
+    hero_role: "Экономист-аналитик и руководитель исследовательских проектов — инвестиционная, торговая и промышленная политика",
+    hero_bio: "14+ лет в экономической, торговой и инвестиционной аналитике: от переговоров по ВТО и тарифной политике до руководства с 2023 года проектом «Мониторинг взаимных инвестиций» совместно с Евразийским банком развития (ЕАБР) и аналитической платформой TradeReport. Директор по инвестициям в ТОО «Национальное бюро экономических исследований».",
+    hero_cta_contact: "Написать",
+    stat_years: "лет в аналитике",
+    stat_tg: "подписчиков Telegram",
+    stat_th: "подписчиков Threads",
+    stat_kids: "отец троих детей",
+    media_label: "Материалы перепечатывают",
+    media_vlast: "Власть",
+    about_title: "Обо мне",
+    about_p1: "Экономист-аналитик с 14-летним опытом в инвестиционной, торговой и промышленной политике. Участвовал в тарифных переговорах в рамках вступления Казахстана в ВТО, а также в торгово-экономических переговорах Казахстана с Ираном, Израилем, Сингапуром, Россией и Кыргызстаном. Руководил разработкой Концепции инвестиционной политики РК, Рейтинга инвестиционной активности регионов Казахстана и проектом «Мониторинг взаимных инвестиций ЕАБР».",
+    about_p2: "Образование — механико-математический факультет МГУ им. М.В. Ломоносова (2011), что определяет подход к данным: строгая методология и проверяемые модели, а не только нарратив. Дополнительно — программы IMF по макроэкономическому анализу, WTO Workshop on Trade Policy Modelling (Вена) и General Equilibrium Modelling using RunGTAP (Бангкок).",
+    about_p3: "Веду аналитическую платформу TradeReport — о торговле, инвестициях и региональной экономике Казахстана и Центральной Азии. Член клуба экспертов при Сенате РК, зачислен в региональный кадровый резерв г. Астана, вошёл в Топ-100 Президентского молодёжного кадрового резерва.",
+    about_p4: "Казахский — родной, русский — C2, английский — B2 (в процессе активного развития).",
+    skills_title: "Компетенции",
+    tag_1: "Внешняя торговля", tag_2: "ПИИ / FDI", tag_3: "Промышленная политика",
+    tag_4: "Региональное развитие", tag_5: "СЭЗ / индустриальные зоны", tag_6: "ИОК",
+    tag_7: "Макроанализ", tag_8: "Инвестпредложения для инвесторов", tag_9: "Переговоры",
+    tag_10: "Регрессионный анализ",
+    exp_title: "Опыт",
+    exp_0_when: "Апрель 2026 — н.в.", exp_0_role: "Директор по инвестициям",
+    exp_0_org: "ТОО «Национальное бюро экономических исследований»",
+    exp_0_desc: "Руководство аналитическими проектами по инвестиционной, промышленной и торговой политике. С 2023 года — руководитель проекта «Мониторинг взаимных инвестиций», реализуемого совместно с Евразийским банком развития (ЕАБР). Развитие платформы TradeReport.",
+    exp_1_when: "Дек 2024 — апр 2025", exp_1_role: "Зам. директора департамента стратегических проектов",
+    exp_1_org: "Allur Auto, группа автомобильных компаний",
+    exp_1_desc: "Мониторинг проектов локализации, производственной кооперации и промышленной инфраструктуры. Переговоры с соинвесторами.",
+    exp_2_when: "Сен 2024 — ноя 2024", exp_2_role: "Директор",
+    exp_2_desc: "Взаимодействие с инвесторами, формирование ценностных предложений для повышения инвестиционной привлекательности Актюбинской области.",
+    exp_3_when: "Ноя 2019 — авг 2024", exp_3_role: "Директор Центра развития инвестиционной и торговой политики",
+    exp_3_org: "АО «Институт экономических исследований»",
+    exp_3_desc: "Разработка Концепции инвестиционной политики и Рейтинга инвестиционной активности регионов Казахстана. Руководство проектом «Мониторинг взаимных инвестиций ЕАБР — 2023».",
+    exp_4_when: "Июль — окт 2019", exp_4_role: "Консультант",
+    exp_4_desc: "Разработка Стратегии развития города Павлодар до 2050 года и рейтинга экспортоориентированности регионов Казахстана.",
+    exp_5_when: "Окт 2011 — май 2019", exp_5_role: "От эксперта до руководителя департамента анализа доступа на рынок товаров",
+    exp_5_org: "АО «Центр развития торговой политики» при МНЭ РК",
+    exp_5_desc: "Тарифные переговоры в рамках вступления Казахстана в ВТО; торгово-экономические переговоры с Ираном, Израилем, Сингапуром, Россией и Кыргызстаном.",
+    exp_6_role: "Механико-математический факультет, математика",
+    exp_6_org: "МГУ им. М.В. Ломоносова",
+    exp_6_desc: "Базовое математическое образование, определяющее методологический подход к экономическому анализу.",
+    timeline_toggle_show: "Показать весь опыт →",
+    timeline_toggle_hide: "Свернуть ↑",
+    analytics_title: "Аналитика",
+    an_1_title: "Рейтинг инвестиционной активности регионов РК", an_1_meta: "Методология и расчёты",
+    an_1_p: "Оценка регионов Казахстана по объёму и качеству привлекаемых инвестиций.",
+    an_2_title: "Рейтинг СЭЗ Казахстана", an_2_meta: "Собственная методология",
+    an_2_p: "Оценка вклада каждой из 18 СЭЗ в региональную экономику — не по абсолютным, а по относительным показателям.",
+    an_3_title: "Мониторинг взаимных инвестиций ЕАБР", an_3_meta: "EABR · с 2023 г.",
+    an_3_p: "Флагманский проект: взаимные ПИИ в Евразийском регионе достигли рекордных $48,4 млрд.",
+    an_4_title: "Аналитика на EconomyKZ.org", an_4_meta: "Регулярные материалы",
+    an_4_p: "Статьи по инвестициям, промышленной политике и региональной экономике Казахстана.",
+    link_read: "Скоро", link_read2: "Скоро", link_report: "Читать доклад →", link_site: "Открыть сайт →",
+    projects_title: "Проекты",
+    proj_1_meta: "Telegram · 2 039 подписчиков",
+    proj_1_p: "Аналитический канал о торговле, инвестициях и промышленной политике Казахстана и Центральной Азии.",
+    proj_2_title: "TradeReport на Threads", proj_2_meta: "Threads · 1 582 подписчика",
+    proj_2_p: "Короткие данные-визуализации, карты и сравнения по экономике региона.",
+    link_channel: "Открыть канал →", link_profile: "Открыть профиль →",
+    interviews_title: "Интервью",
+    int_1_title: "Интервью 1", int_2_title: "Интервью 2", int_3_title: "Интервью 3",
+    int_tbd: "Название уточняется.", int_tbd2: "Название уточняется.", int_tbd3: "Название уточняется.",
+    link_watch1: "Смотреть →", link_watch2: "Смотреть →", link_watch3: "Смотреть →",
+    contact_title: "Открыт к сотрудничеству и новым проектам",
+    contact_p: "Аналитика по торговле и инвестициям, региональные рейтинги, консультации по промышленной политике.",
+    contact_tg: "Написать в Telegram",
+    footer_text: "© 2026 Ернар Серік · TradeReport — Trade & Investment Analytics · Astana, Kazakhstan"
+  },
+  en: {
+    page_title: "Yernar Serik — Economist | Trade & Investment Analytics",
+    hero_location: "Astana, Kazakhstan",
+    nav_name: "Yernar Serik",
+    nav_about: "About",
+    nav_experience: "Experience",
+    nav_analytics: "Analytics",
+    nav_work: "Projects",
+    nav_interviews: "Interviews",
+    nav_contact: "Contact",
+    hero_name: "Yernar Serik",
+    hero_role: "Economist and Research Project Lead — investment, trade, and industrial policy",
+    hero_bio: "14+ years in economic, trade, and investment analytics: from WTO accession negotiations and tariff policy to leading the \u201cMutual Investment Monitoring\u201d project with the Eurasian Development Bank (EDB) since 2023, and the TradeReport analytics platform. Director of Investments at National Bureau of Economic Research LLP.",
+    hero_cta_contact: "Get in touch",
+    stat_years: "years in analytics",
+    stat_tg: "Telegram subscribers",
+    stat_th: "Threads followers",
+    stat_kids: "father of three",
+    media_label: "Republished by",
+    media_vlast: "Vlast",
+    about_title: "About",
+    about_p1: "Economist and analyst with 14 years of experience in investment, trade, and industrial policy. Took part in tariff negotiations for Kazakhstan's WTO accession, as well as trade and economic negotiations with Iran, Israel, Singapore, Russia, and Kyrgyzstan. Led the development of Kazakhstan's Investment Policy Concept, the Regional Investment Activity Rating, and the \u201cEDB Mutual Investment Monitoring\u201d project.",
+    about_p2: "Education — Faculty of Mechanics and Mathematics, Lomonosov Moscow State University (2011), which shapes a data-first approach: rigorous methodology and verifiable models rather than narrative alone. Additional training — IMF programs in macroeconomic analysis, the WTO Workshop on Trade Policy Modelling (Vienna), and General Equilibrium Modelling using RunGTAP (Bangkok).",
+    about_p3: "Runs the TradeReport analytics platform — covering trade, investment, and regional economics of Kazakhstan and Central Asia. Member of the Expert Club under the Senate of Kazakhstan, enrolled in the Astana regional personnel reserve, and reached the Top-100 of the Presidential Youth Personnel Reserve.",
+    about_p4: "Kazakh — native, Russian — C2, English — B2 (actively improving).",
+    skills_title: "Expertise",
+    tag_1: "Foreign trade", tag_2: "FDI", tag_3: "Industrial policy",
+    tag_4: "Regional development", tag_5: "SEZ / industrial zones", tag_6: "Fixed capital investment",
+    tag_7: "Macro analysis", tag_8: "Investor value propositions", tag_9: "Negotiations",
+    tag_10: "Regression analysis",
+    exp_title: "Experience",
+    exp_0_when: "April 2026 — present", exp_0_role: "Director of Investments",
+    exp_0_org: "National Bureau of Economic Research LLP",
+    exp_0_desc: "Leading analytical projects in investment, industrial, and trade policy. Since 2023 — lead of the \u201cMutual Investment Monitoring\u201d project, run jointly with the Eurasian Development Bank (EDB). Developing the TradeReport platform.",
+    exp_1_when: "Dec 2024 — Apr 2025", exp_1_role: "Deputy Director, Strategic Projects Department",
+    exp_1_org: "Allur Auto, automotive group",
+    exp_1_desc: "Monitoring localization projects, production cooperation, and industrial infrastructure. Negotiations with co-investors.",
+    exp_2_when: "Sep 2024 — Nov 2024", exp_2_role: "Director",
+    exp_2_desc: "Investor engagement and shaping value propositions to improve the investment attractiveness of Aktobe region.",
+    exp_3_when: "Nov 2019 — Aug 2024", exp_3_role: "Director, Center for Investment and Trade Policy Development",
+    exp_3_org: "Institute of Economic Research JSC",
+    exp_3_desc: "Developed Kazakhstan's Investment Policy Concept and Regional Investment Activity Rating. Led the \u201cEDB Mutual Investment Monitoring — 2023\u201d project.",
+    exp_4_when: "Jul — Oct 2019", exp_4_role: "Consultant",
+    exp_4_desc: "Developed the Pavlodar City Development Strategy through 2050 and a regional export-orientation rating for Kazakhstan.",
+    exp_5_when: "Oct 2011 — May 2019", exp_5_role: "From Expert to Head of the Market Access Analysis Department",
+    exp_5_org: "Trade Policy Development Center JSC, under the Ministry of National Economy of Kazakhstan",
+    exp_5_desc: "Tariff negotiations for Kazakhstan's WTO accession; trade and economic negotiations with Iran, Israel, Singapore, Russia, and Kyrgyzstan.",
+    exp_6_role: "Faculty of Mechanics and Mathematics",
+    exp_6_org: "Lomonosov Moscow State University",
+    exp_6_desc: "Foundational mathematical training that shapes a methodological approach to economic analysis.",
+    timeline_toggle_show: "Show full experience →",
+    timeline_toggle_hide: "Collapse ↑",
+    analytics_title: "Analytics",
+    an_1_title: "Regional Investment Activity Rating of Kazakhstan", an_1_meta: "Methodology & calculations",
+    an_1_p: "Assessing Kazakhstan's regions by the volume and quality of investment attracted.",
+    an_2_title: "Kazakhstan SEZ Rating", an_2_meta: "Proprietary methodology",
+    an_2_p: "Assessing each of Kazakhstan's 18 SEZs by their relative — not absolute — contribution to the regional economy.",
+    an_3_title: "EDB Mutual Investment Monitoring", an_3_meta: "EDB · since 2023",
+    an_3_p: "Flagship project: mutual FDI in the Eurasian region reached a record $48.4 billion.",
+    an_4_title: "Analytics on EconomyKZ.org", an_4_meta: "Regular contributor",
+    an_4_p: "Articles on investment, industrial policy, and the regional economy of Kazakhstan.",
+    link_read: "Coming soon", link_read2: "Coming soon", link_report: "Read the report →", link_site: "Visit site →",
+    projects_title: "Projects",
+    proj_1_meta: "Telegram · 2,039 subscribers",
+    proj_1_p: "An analytics channel on trade, investment, and industrial policy in Kazakhstan and Central Asia.",
+    proj_2_title: "TradeReport on Threads", proj_2_meta: "Threads · 1,582 followers",
+    proj_2_p: "Short data visuals, maps, and comparisons on the region's economy.",
+    link_channel: "Open channel →", link_profile: "Open profile →",
+    interviews_title: "Interviews",
+    int_1_title: "Interview 1", int_2_title: "Interview 2", int_3_title: "Interview 3",
+    int_tbd: "Title to be added.", int_tbd2: "Title to be added.", int_tbd3: "Title to be added.",
+    link_watch1: "Watch →", link_watch2: "Watch →", link_watch3: "Watch →",
+    contact_title: "Open to collaboration and new projects",
+    contact_p: "Trade and investment analytics, regional ratings, and industrial policy advisory.",
+    contact_tg: "Message on Telegram",
+    footer_text: "© 2026 Yernar Serik · TradeReport — Trade & Investment Analytics · Astana, Kazakhstan"
+  },
+  qaz: {
+    page_title: "Ернар Серік — Экономист | Сауда және инвестициялар аналитикасы",
+    hero_location: "Астана, Қазақстан",
+    nav_name: "Ернар Серік",
+    nav_about: "Мен туралы",
+    nav_experience: "Тәжірибе",
+    nav_analytics: "Аналитика",
+    nav_work: "Жобалар",
+    nav_interviews: "Сұхбаттар",
+    nav_contact: "Байланыс",
+    hero_name: "Ернар Серік",
+    hero_role: "Экономист-аналитик және зерттеу жобаларының жетекшісі — инвестициялық, сауда және өнеркәсіптік саясат",
+    hero_bio: "Экономикалық, сауда және инвестициялық аналитикада 14+ жылдық тәжірибе: ДСҰ келіссөздері мен тарифтік саясаттан бастап, 2023 жылдан бері Еуразиялық даму банкімен (ЕДБ) бірлесіп жүргізілетін «Өзара инвестицияларды мониторингілеу» жобасын және TradeReport аналитикалық платформасын басқаруға дейін. «Ұлттық экономикалық зерттеулер бюросы» ЖШС инвестициялар жөніндегі директоры.",
+    hero_cta_contact: "Хабарласу",
+    stat_years: "аналитикадағы жыл",
+    stat_tg: "Telegram жазылушысы",
+    stat_th: "Threads жазылушысы",
+    stat_kids: "үш баланың әкесі",
+    media_label: "Материалдарды қайта басады",
+    media_vlast: "Vlast",
+    about_title: "Мен туралы",
+    about_p1: "Инвестициялық, сауда және өнеркәсіптік саясатта 14 жылдық тәжірибесі бар экономист-аналитик. Қазақстанның ДСҰ-ға кіруі шеңберіндегі тарифтік келіссөздерге, сондай-ақ Иран, Израиль, Сингапур, Ресей және Қырғызстанмен сауда-экономикалық келіссөздерге қатысты. ҚР Инвестициялық саясат тұжырымдамасын, Қазақстан өңірлерінің инвестициялық белсенділік рейтингін және «ЕДБ өзара инвестицияларды мониторингілеу» жобасын әзірлеуді басқарды.",
+    about_p2: "Білімі — М.В. Ломоносов атындағы ММУ механика-математика факультеті (2011), бұл деректерге деген көзқарасты айқындайды: тек баяндау емес, қатаң әдіснама және тексерілетін модельдер. Қосымша — IMF-тің макроэкономикалық талдау бойынша бағдарламалары, WTO Workshop on Trade Policy Modelling (Вена) және General Equilibrium Modelling using RunGTAP (Бангкок).",
+    about_p3: "TradeReport аналитикалық платформасын жүргізеді — Қазақстан мен Орталық Азияның сауда, инвестиция және өңірлік экономикасы туралы. ҚР Сенаты жанындағы сарапшылар клубының мүшесі, Астана қаласының өңірлік кадр резервіне енген, ҚР Президентінің жастар кадр резервінің Топ-100-іне кірген.",
+    about_p4: "Қазақ тілі — ана тілі, орыс тілі — C2, ағылшын тілі — B2 (белсенді дамыту үстінде).",
+    skills_title: "Құзыреттер",
+    tag_1: "Сыртқы сауда", tag_2: "ТШИ / FDI", tag_3: "Өнеркәсіптік саясат",
+    tag_4: "Өңірлік даму", tag_5: "АЭА / индустриялық аймақтар", tag_6: "Негізгі капиталға инвестициялар",
+    tag_7: "Макроталдау", tag_8: "Инвесторларға ұсыныстар", tag_9: "Келіссөздер",
+    tag_10: "Регрессиялық талдау",
+    exp_title: "Тәжірибе",
+    exp_0_when: "2026 ж. сәуір — қазіргі уақыт", exp_0_role: "Инвестициялар жөніндегі директор",
+    exp_0_org: "«Ұлттық экономикалық зерттеулер бюросы» ЖШС",
+    exp_0_desc: "Инвестициялық, өнеркәсіптік және сауда саясаты бойынша аналитикалық жобаларды басқару. 2023 жылдан бері — Еуразиялық даму банкімен (ЕДБ) бірлесіп жүзеге асырылатын «Өзара инвестицияларды мониторингілеу» жобасының жетекшісі. TradeReport платформасын дамыту.",
+    exp_1_when: "2024 ж. желтоқсан — 2025 ж. сәуір", exp_1_role: "Стратегиялық жобалар департаменті директорының орынбасары",
+    exp_1_org: "Allur Auto, автомобиль компанияларының тобы",
+    exp_1_desc: "Оқшаулау, өндірістік кооперация және өнеркәсіптік инфрақұрылым жобаларын бақылау. Тең инвесторлармен келіссөздер.",
+    exp_2_when: "2024 ж. қыркүйек — қараша", exp_2_role: "Директор",
+    exp_2_desc: "Инвесторлармен өзара іс-қимыл, Ақтөбе облысының инвестициялық тартымдылығын арттыру үшін құндылық ұсыныстарын қалыптастыру.",
+    exp_3_when: "2019 ж. қараша — 2024 ж. тамыз", exp_3_role: "Инвестициялық және сауда саясатын дамыту орталығының директоры",
+    exp_3_org: "«Экономикалық зерттеулер институты» АҚ",
+    exp_3_desc: "Инвестициялық саясат тұжырымдамасын және Қазақстан өңірлерінің инвестициялық белсенділік рейтингін әзірлеу. «ЕДБ өзара инвестицияларды мониторингілеу — 2023» жобасын басқару.",
+    exp_4_when: "2019 ж. шілде — қазан", exp_4_role: "Кеңесші",
+    exp_4_desc: "Павлодар қаласын 2050 жылға дейін дамыту стратегиясын және Қазақстан өңірлерінің экспортқа бағдарлану рейтингін әзірлеу.",
+    exp_5_when: "2011 ж. қазан — 2019 ж. мамыр", exp_5_role: "Сарапшыдан тауарлар нарығына қол жеткізуді талдау департаментінің басшысына дейін",
+    exp_5_org: "ҚР ҰЭМ жанындағы «Сауда саясатын дамыту орталығы» АҚ",
+    exp_5_desc: "Қазақстанның ДСҰ-ға кіруі шеңберіндегі тарифтік келіссөздер; Иран, Израиль, Сингапур, Ресей және Қырғызстанмен сауда-экономикалық келіссөздер.",
+    exp_6_role: "Механика-математика факультеті, математика",
+    exp_6_org: "М.В. Ломоносов атындағы ММУ",
+    exp_6_desc: "Экономикалық талдауға деген әдіснамалық көзқарасты қалыптастыратын негізгі математикалық білім.",
+    timeline_toggle_show: "Барлық тәжірибені көрсету →",
+    timeline_toggle_hide: "Жию ↑",
+    analytics_title: "Аналитика",
+    an_1_title: "ҚР өңірлерінің инвестициялық белсенділік рейтингі", an_1_meta: "Әдіснама және есептеулер",
+    an_1_p: "Қазақстан өңірлерін тартылған инвестициялардың көлемі мен сапасы бойынша бағалау.",
+    an_2_title: "Қазақстан АЭА рейтингі", an_2_meta: "Меншікті әдіснама",
+    an_2_p: "18 АЭА-ның әрқайсысының өңірлік экономикаға қосқан үлесін абсолютті емес, салыстырмалы көрсеткіштер бойынша бағалау.",
+    an_3_title: "ЕДБ өзара инвестицияларды мониторингілеу", an_3_meta: "ЕДБ · 2023 жылдан бері",
+    an_3_p: "Флагман жоба: Еуразия өңіріндегі өзара ТШИ рекордтық 48,4 млрд долларға жетті.",
+    an_4_title: "EconomyKZ.org сайтындағы аналитика", an_4_meta: "Тұрақты автор",
+    an_4_p: "Қазақстанның инвестициялары, өнеркәсіптік саясаты және өңірлік экономикасы туралы мақалалар.",
+    link_read: "Жақында", link_read2: "Жақында", link_report: "Баяндаманы оқу →", link_site: "Сайтқа өту →",
+    projects_title: "Жобалар",
+    proj_1_meta: "Telegram · 2 039 жазылушы",
+    proj_1_p: "Қазақстан мен Орталық Азияның сауда, инвестициялары және өнеркәсіптік саясаты туралы аналитикалық арна.",
+    proj_2_title: "TradeReport Threads-те", proj_2_meta: "Threads · 1 582 жазылушы",
+    proj_2_p: "Өңір экономикасы бойынша қысқа деректік визуалдар, карталар және салыстырулар.",
+    link_channel: "Арнаны ашу →", link_profile: "Профильді ашу →",
+    interviews_title: "Сұхбаттар",
+    int_1_title: "1-сұхбат", int_2_title: "2-сұхбат", int_3_title: "3-сұхбат",
+    int_tbd: "Атауы нақтыланады.", int_tbd2: "Атауы нақтыланады.", int_tbd3: "Атауы нақтыланады.",
+    link_watch1: "Қарау →", link_watch2: "Қарау →", link_watch3: "Қарау →",
+    contact_title: "Ынтымақтастыққа және жаңа жобаларға ашықпын",
+    contact_p: "Сауда және инвестициялар аналитикасы, өңірлік рейтингтер, өнеркәсіптік саясат бойынша консультация.",
+    contact_tg: "Telegram-ға жазу",
+    footer_text: "© 2026 Ернар Серік · TradeReport — Сауда және инвестициялар аналитикасы · Астана, Қазақстан"
+  }
+};
+
+function applyLang(lang){
+  const dict = T[lang];
+  document.querySelectorAll('[data-i18n]').forEach(function(el){
+    const key = el.getAttribute('data-i18n');
+    if(dict[key] !== undefined){ el.textContent = dict[key]; }
+  });
+  document.title = dict.page_title;
+  document.documentElement.lang = lang;
+  document.getElementById('btn-ru').classList.toggle('active', lang==='ru');
+  document.getElementById('btn-en').classList.toggle('active', lang==='en');
+  document.getElementById('btn-qaz').classList.toggle('active', lang==='qaz');
+  // keep the show/hide state of the timeline in sync with the new language
+  const more = document.getElementById('timeline-more');
+  const toggleBtn = document.getElementById('timeline-toggle');
+  const expanded = more.style.display === 'block';
+  toggleBtn.textContent = expanded ? dict.timeline_toggle_hide : dict.timeline_toggle_show;
+  try{ localStorage.setItem('site-lang', lang); }catch(e){}
+}
+
+function setLang(lang){ applyLang(lang); }
+
+function toggleTimeline(){
+  const m = document.getElementById('timeline-more');
+  const expanded = m.style.display === 'block';
+  m.style.display = expanded ? 'none' : 'block';
+  const lang = document.documentElement.lang;
+  const dict = T[lang] ? T[lang] : T.ru;
+  document.getElementById('timeline-toggle').textContent = expanded ? dict.timeline_toggle_show : dict.timeline_toggle_hide;
+}
+
+(function init(){
+  let saved = 'ru';
+  try{ saved = localStorage.getItem('site-lang') || 'ru'; }catch(e){}
+  applyLang(saved);
+})();
+</script>
+
+</body>
+</html>
